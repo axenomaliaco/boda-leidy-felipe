@@ -1,17 +1,17 @@
 :root {
-  --emerald-dark: #0e281c;
-  --emerald-main: #173d2b;
-  --emerald-mid: #1f4f38;
-  --emerald-sage: #738b7f;
-  --emerald-sage-light: #94a99e;
-  --paper-cream: #fbf7ef;
-  --paper-warm: #f3ead9;
-  --ink-dark: #223027;
-  --ink-soft: #4e5d53;
-  --gold-light: #f6e3a8;
+  --bronze-dark: #3a2d1f;
+  --bronze-main: #59442c;
+  --bronze-mid: #745a3a;
+  --beige-deep: #bfa785;
+  --beige-light: #ebdec9;
+  --paper-cream: #fdf9f2;
+  --paper-warm: #f5ecdc;
+  --ink-dark: #433425;
+  --ink-soft: #6e5c48;
+  --gold-light: #f9e9b8;
   --gold-main: #cfa349;
-  --gold-deep: #9c7221;
-  --gold-gradient: linear-gradient(135deg, #b58932 0%, #f5df9c 45%, #c99a3e 72%, #f1d483 100%);
+  --gold-deep: #966c1d;
+  --gold-gradient: linear-gradient(135deg, #8b6219 0%, #dfb85b 45%, #a87b26 74%, #e9c977 100%);
   --font-script: "Alex Brush", cursive;
   --font-display: "Cinzel", serif;
   --font-body: "Cormorant Garamond", Georgia, serif;
@@ -27,14 +27,14 @@
 
 html {
   scroll-behavior: smooth;
-  background-color: #0b1b13;
+  background-color: #2b2218;
 }
 
 body {
   min-height: 100dvh;
   font-family: var(--font-body);
   color: var(--ink-dark);
-  background-color: #0b1b13;
+  background-color: #2b2218;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
@@ -61,7 +61,7 @@ body.is-locked {
   background-image: url("assets/og-invitacion.jpg");
   background-size: cover;
   background-position: center;
-  filter: blur(18px) saturate(0.85) brightness(0.42);
+  filter: blur(22px) sepia(0.55) saturate(0.75) brightness(0.55);
   transform: scale(1.06);
 }
 
@@ -69,7 +69,7 @@ body.is-locked {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 50% 42%, rgba(212, 168, 79, 0.14) 0%, rgba(11, 27, 19, 0.72) 60%, rgba(7, 17, 12, 0.92) 100%);
+    radial-gradient(circle at 50% 42%, rgba(246, 224, 175, 0.24) 0%, rgba(74, 57, 38, 0.72) 58%, rgba(36, 27, 18, 0.92) 100%);
 }
 
 .bokeh {
@@ -128,8 +128,8 @@ body.is-locked {
   gap: 8px;
   padding: 9px 14px;
   border-radius: 999px;
-  border: 1px solid rgba(232, 197, 116, 0.45);
-  background: rgba(14, 38, 26, 0.78);
+  border: 1px solid rgba(232, 197, 116, 0.55);
+  background: rgba(58, 45, 31, 0.8);
   backdrop-filter: blur(10px);
   color: var(--gold-light);
   font-family: var(--font-display);
@@ -142,7 +142,7 @@ body.is-locked {
 
 .music-btn:hover {
   transform: translateY(-1px);
-  background: rgba(23, 61, 43, 0.92);
+  background: rgba(89, 68, 44, 0.92);
 }
 
 .music-btn.is-hidden {
@@ -264,16 +264,16 @@ body.is-locked {
   pointer-events: none;
 }
 
-/* Interior profundo del sobre (visible al abrir la solapa) */
+/* Interior profundo del sobre (beige champán cálido para contrastar con la carta crema) */
 .env-back {
   position: absolute;
   inset: 0;
   border-radius: 6px;
-  background: linear-gradient(180deg, #0b1f15 0%, #102b1d 45%, #0c2116 100%);
+  background: linear-gradient(180deg, #9d8461 0%, #b39b78 45%, #8f7654 100%);
   box-shadow:
-    0 28px 60px rgba(0, 0, 0, 0.65),
-    inset 0 12px 24px rgba(0, 0, 0, 0.55),
-    inset 0 0 0 1px rgba(246, 227, 168, 0.1);
+    0 28px 60px rgba(24, 17, 10, 0.58),
+    inset 0 12px 24px rgba(74, 54, 30, 0.42),
+    inset 0 0 0 1px rgba(255, 245, 224, 0.28);
   overflow: hidden;
   z-index: 1;
 }
@@ -281,7 +281,7 @@ body.is-locked {
 .env-interior-depth {
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at 50% 22%, rgba(30, 74, 52, 0.45) 0%, rgba(8, 22, 15, 0.92) 78%);
+  background: radial-gradient(ellipse at 50% 22%, rgba(235, 217, 186, 0.38) 0%, rgba(122, 98, 68, 0.85) 80%);
 }
 
 .env-interior-rim-light {
@@ -290,7 +290,7 @@ body.is-locked {
   right: 0;
   width: 42%;
   height: 100%;
-  background: linear-gradient(245deg, rgba(255, 226, 156, 0.14) 0%, transparent 62%);
+  background: linear-gradient(245deg, rgba(255, 244, 212, 0.26) 0%, transparent 62%);
 }
 
 /* Sombra proyectada por la solapa sobre el bolsillo al doblarse */
@@ -477,7 +477,7 @@ body.is-locked {
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.45));
+  filter: drop-shadow(0 1px 1px rgba(255, 250, 238, 0.65)) drop-shadow(0 2px 3px rgba(82, 58, 20, 0.28));
   letter-spacing: 0.02em;
 }
 
@@ -485,7 +485,7 @@ body.is-locked {
   width: 68%;
   max-width: 190px;
   margin-top: -4px;
-  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.35));
+  filter: drop-shadow(0 1px 1px rgba(255, 250, 238, 0.55));
 }
 
 /* Sello de lacre dorado anclado a la punta de la solapa */
@@ -554,8 +554,8 @@ body.is-locked {
   gap: 10px;
   padding: 10px 20px;
   border-radius: 999px;
-  border: 1px solid rgba(246, 227, 168, 0.28);
-  background: rgba(14, 38, 26, 0.55);
+  border: 1px solid rgba(246, 227, 168, 0.42);
+  background: rgba(58, 45, 31, 0.68);
   backdrop-filter: blur(8px);
   color: var(--gold-light);
   font-family: var(--font-body);
@@ -605,8 +605,8 @@ body.is-locked {
   gap: 8px;
   padding: 14px 24px 11px;
   border-radius: 28px;
-  background: rgba(14, 38, 26, 0.82);
-  border: 1px solid rgba(246, 227, 168, 0.38);
+  background: rgba(58, 45, 31, 0.86);
+  border: 1px solid rgba(246, 227, 168, 0.45);
   backdrop-filter: blur(10px);
   color: var(--gold-light);
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
@@ -810,13 +810,13 @@ body.is-locked {
 .date-banner {
   margin-top: 10px;
   padding: 8px 22px;
-  border-top: 1px solid rgba(207, 163, 73, 0.45);
-  border-bottom: 1px solid rgba(207, 163, 73, 0.45);
+  border-top: 1px solid rgba(207, 163, 73, 0.5);
+  border-bottom: 1px solid rgba(207, 163, 73, 0.5);
   font-family: var(--font-display);
   font-size: clamp(0.82rem, 2.4vw, 1rem);
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--emerald-main);
+  color: var(--bronze-main);
 }
 
 /* Versículo */
@@ -908,7 +908,7 @@ body.is-locked {
   font-family: var(--font-script);
   font-size: clamp(2.2rem, 7.5vw, 3.2rem);
   font-weight: 400;
-  color: var(--emerald-main);
+  color: var(--gold-deep);
   line-height: 1.1;
 }
 
@@ -951,15 +951,15 @@ body.is-locked {
   gap: 9px;
   padding: 11px 22px;
   border-radius: 999px;
-  background: linear-gradient(135deg, var(--emerald-main) 0%, var(--emerald-dark) 100%);
-  border: 1px solid rgba(207, 163, 73, 0.65);
-  color: var(--gold-light);
+  background: linear-gradient(135deg, #b88b35 0%, #8f661d 100%);
+  border: 1px solid rgba(246, 227, 168, 0.72);
+  color: #fffaf0;
   text-decoration: none;
   font-family: var(--font-display);
   font-size: 0.74rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  box-shadow: 0 8px 20px rgba(14, 40, 28, 0.22);
+  box-shadow: 0 8px 20px rgba(120, 86, 26, 0.26);
   transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
 }
 
@@ -971,8 +971,8 @@ body.is-locked {
 
 .gold-btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 12px 26px rgba(14, 40, 28, 0.34);
-  background: linear-gradient(135deg, var(--emerald-mid) 0%, var(--emerald-main) 100%);
+  box-shadow: 0 12px 26px rgba(120, 86, 26, 0.38);
+  background: linear-gradient(135deg, #caa049 0%, #9f7322 100%);
 }
 
 /* Cierre */
@@ -1010,8 +1010,8 @@ body.is-locked {
 }
 
 .replay-btn:hover {
-  color: var(--emerald-main);
-  border-bottom-color: var(--emerald-main);
+  color: var(--bronze-dark);
+  border-bottom-color: var(--bronze-dark);
 }
 
 /* =========================================================
