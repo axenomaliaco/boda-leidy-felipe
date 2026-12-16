@@ -666,7 +666,7 @@ body.is-locked {
 /* Hoja de la carta */
 .letter-wrapper {
   width: 100%;
-  max-width: 720px;
+  max-width: 760px;
   margin: 0 auto;
 }
 
@@ -745,8 +745,8 @@ body.is-locked {
 .blank-whisper {
   font-family: var(--font-body);
   font-style: italic;
-  font-size: clamp(1.05rem, 3.2vw, 1.3rem);
-  color: rgba(156, 114, 33, 0.72);
+  font-size: clamp(1.22rem, 3.6vw, 1.5rem);
+  color: rgba(156, 114, 33, 0.78);
   letter-spacing: 0.04em;
 }
 
@@ -764,17 +764,17 @@ body.is-locked {
 
 .story-block {
   width: 100%;
-  max-width: 540px;
+  max-width: 580px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 14px;
+  gap: 16px;
 }
 
 .kicker {
   font-family: var(--font-display);
-  font-size: clamp(0.76rem, 2.2vw, 0.92rem);
-  letter-spacing: 0.28em;
+  font-size: clamp(0.88rem, 2.6vw, 1.06rem);
+  letter-spacing: 0.24em;
   text-transform: uppercase;
   color: var(--gold-deep);
 }
@@ -783,13 +783,13 @@ body.is-locked {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 4px;
+  gap: 6px;
   margin-top: 8px;
 }
 
 .couple-names .magic-script {
   font-family: var(--font-script);
-  font-size: clamp(2.5rem, 9vw, 4.1rem);
+  font-size: clamp(2.85rem, 10vw, 4.5rem);
   font-weight: 400;
   line-height: 1.15;
   background: linear-gradient(135deg, #8b6318 0%, #cfa349 45%, #8a6016 100%);
@@ -802,19 +802,19 @@ body.is-locked {
 .couple-amp {
   font-family: var(--font-body);
   font-style: italic;
-  font-size: clamp(1.6rem, 5vw, 2.2rem);
+  font-size: clamp(1.85rem, 5.5vw, 2.5rem);
   color: var(--gold-main);
   line-height: 1;
 }
 
 .date-banner {
   margin-top: 10px;
-  padding: 8px 22px;
+  padding: 10px 24px;
   border-top: 1px solid rgba(207, 163, 73, 0.5);
   border-bottom: 1px solid rgba(207, 163, 73, 0.5);
   font-family: var(--font-display);
-  font-size: clamp(0.82rem, 2.4vw, 1rem);
-  letter-spacing: 0.2em;
+  font-size: clamp(0.94rem, 2.7vw, 1.14rem);
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--bronze-main);
 }
@@ -827,16 +827,16 @@ body.is-locked {
 .verse-text {
   font-family: var(--font-body);
   font-style: italic;
-  font-size: clamp(1.2rem, 3.8vw, 1.55rem);
-  line-height: 1.65;
+  font-size: clamp(1.38rem, 4.2vw, 1.78rem);
+  line-height: 1.62;
   color: var(--ink-dark);
 }
 
 .verse-ref {
   font-family: var(--font-display);
   font-style: normal;
-  font-size: 0.82rem;
-  letter-spacing: 0.22em;
+  font-size: clamp(0.88rem, 2.4vw, 0.98rem);
+  letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--gold-deep);
 }
@@ -851,12 +851,12 @@ body.is-locked {
 .section-intro {
   font-family: var(--font-body);
   font-style: italic;
-  font-size: clamp(1.12rem, 3.4vw, 1.38rem);
+  font-size: clamp(1.3rem, 3.8vw, 1.6rem);
   color: var(--ink-soft);
 }
 
 .parents-block {
-  max-width: 600px;
+  max-width: 640px;
 }
 
 .parents-grid {
@@ -871,20 +871,20 @@ body.is-locked {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
 }
 
 .sub-label {
   font-family: var(--font-display);
-  font-size: 0.76rem;
-  letter-spacing: 0.2em;
+  font-size: clamp(0.84rem, 2.4vw, 0.94rem);
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--gold-deep);
   margin-bottom: 4px;
 }
 
 .parent-name {
-  font-size: clamp(1.06rem, 2.8vw, 1.26rem);
+  font-size: clamp(1.24rem, 3.4vw, 1.44rem);
   font-weight: 500;
   color: var(--ink-dark);
   line-height: 1.4;
@@ -892,37 +892,38 @@ body.is-locked {
 
 /* Ceremonia y Celebración */
 .event-block {
-  padding: 26px 20px;
+  padding: 30px 24px;
   border-radius: 6px;
-  background: rgba(255, 253, 248, 0.55);
-  border: 1px solid rgba(207, 163, 73, 0.28);
+  background: rgba(255, 253, 248, 0.58);
+  border: 1px solid rgba(207, 163, 73, 0.3);
 }
 
 .event-icon {
-  width: 44px;
-  height: 44px;
+  width: 48px;
+  height: 48px;
   color: var(--gold-deep);
 }
 
 .event-title {
   font-family: var(--font-script);
-  font-size: clamp(2.2rem, 7.5vw, 3.2rem);
+  font-size: clamp(2.55rem, 8.2vw, 3.6rem);
   font-weight: 400;
   color: var(--gold-deep);
-  line-height: 1.1;
+  line-height: 1.12;
 }
 
 .event-place {
   font-family: var(--font-display);
-  font-size: clamp(0.95rem, 2.8vw, 1.12rem);
+  font-size: clamp(1.06rem, 3.1vw, 1.26rem);
   letter-spacing: 0.08em;
   color: var(--ink-dark);
   font-weight: 600;
 }
 
 .event-address {
-  font-size: clamp(1.06rem, 3.1vw, 1.24rem);
+  font-size: clamp(1.22rem, 3.5vw, 1.44rem);
   color: var(--ink-soft);
+  line-height: 1.45;
 }
 
 .event-meta {
@@ -932,8 +933,8 @@ body.is-locked {
   align-items: center;
   gap: 8px;
   font-family: var(--font-display);
-  font-size: clamp(0.76rem, 2.2vw, 0.88rem);
-  letter-spacing: 0.14em;
+  font-size: clamp(0.86rem, 2.5vw, 1.02rem);
+  letter-spacing: 0.13em;
   text-transform: uppercase;
   color: var(--gold-deep);
   margin-top: 4px;
@@ -943,29 +944,29 @@ body.is-locked {
   color: var(--gold-main);
 }
 
-/* Botones de Google Maps */
+/* Botones dorados (Google Maps y Confirmación) */
 .gold-btn {
   margin-top: 10px;
   display: inline-flex;
   align-items: center;
   gap: 9px;
-  padding: 11px 22px;
+  padding: 13px 26px;
   border-radius: 999px;
   background: linear-gradient(135deg, #b88b35 0%, #8f661d 100%);
   border: 1px solid rgba(246, 227, 168, 0.72);
   color: #fffaf0;
   text-decoration: none;
   font-family: var(--font-display);
-  font-size: 0.74rem;
-  letter-spacing: 0.16em;
+  font-size: clamp(0.8rem, 2.3vw, 0.88rem);
+  letter-spacing: 0.15em;
   text-transform: uppercase;
   box-shadow: 0 8px 20px rgba(120, 86, 26, 0.26);
   transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
 }
 
 .gold-btn svg {
-  width: 16px;
-  height: 16px;
+  width: 17px;
+  height: 17px;
   flex-shrink: 0;
 }
 
@@ -973,6 +974,58 @@ body.is-locked {
   transform: translateY(-2px);
   box-shadow: 0 12px 26px rgba(120, 86, 26, 0.38);
   background: linear-gradient(135deg, #caa049 0%, #9f7322 100%);
+}
+
+/* Código de vestuario */
+.dresscode-block {
+  padding: 26px 24px;
+  border-radius: 6px;
+  background: rgba(255, 253, 248, 0.5);
+  border: 1px solid rgba(207, 163, 73, 0.28);
+}
+
+.dresscode-badge {
+  padding: 8px 28px;
+  border-top: 1px solid rgba(207, 163, 73, 0.55);
+  border-bottom: 1px solid rgba(207, 163, 73, 0.55);
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 2.9vw, 1.2rem);
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--bronze-main);
+  font-weight: 500;
+}
+
+/* Confirmación de asistencia (RSVP) */
+.rsvp-block {
+  padding: 32px 24px;
+  border-radius: 6px;
+  background: linear-gradient(180deg, rgba(255, 253, 248, 0.72) 0%, rgba(246, 236, 218, 0.55) 100%);
+  border: 1px solid rgba(207, 163, 73, 0.38);
+  gap: 18px;
+}
+
+.rsvp-message {
+  font-family: var(--font-body);
+  font-size: clamp(1.26rem, 3.7vw, 1.52rem);
+  line-height: 1.62;
+  color: var(--ink-dark);
+}
+
+.rsvp-deadline {
+  padding: 10px 18px;
+  border-radius: 6px;
+  background: rgba(207, 163, 73, 0.12);
+  border: 1px solid rgba(207, 163, 73, 0.35);
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: clamp(1.18rem, 3.4vw, 1.38rem);
+  font-weight: 600;
+  color: var(--bronze-main);
+}
+
+.rsvp-btn {
+  padding: 14px 30px;
 }
 
 /* Cierre */
@@ -983,13 +1036,13 @@ body.is-locked {
 
 .closing-text {
   font-style: italic;
-  font-size: clamp(1.16rem, 3.4vw, 1.4rem);
+  font-size: clamp(1.3rem, 3.8vw, 1.56rem);
   color: var(--ink-soft);
 }
 
 .closing-sign {
   font-family: var(--font-script);
-  font-size: clamp(2.4rem, 8vw, 3.5rem);
+  font-size: clamp(2.7rem, 8.6vw, 3.85rem);
   color: var(--gold-deep);
   line-height: 1.1;
 }
@@ -1001,7 +1054,7 @@ body.is-locked {
   border-bottom: 1px solid rgba(156, 114, 33, 0.45);
   color: var(--gold-deep);
   font-family: var(--font-display);
-  font-size: 0.72rem;
+  font-size: 0.82rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   padding: 6px 4px;
